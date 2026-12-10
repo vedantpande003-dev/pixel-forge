@@ -26,7 +26,7 @@ you're in VS Code or Codespaces.
 
 ## Progress
 
-- [ ] Q1 Recipe page
+- [x] Q1 Recipe page
 - [ ] Q2 Terms & Conditions page
 - [ ] Q3 Science notes
 - [ ] Q4 Restaurant menu
