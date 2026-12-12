@@ -28,7 +28,7 @@ you're in VS Code or Codespaces.
 
 - [x] Q1 Recipe page
 - [x] Q2 Terms & Conditions page
-- [ ] Q3 Science notes
+- [x] Q3 Science notes
 - [ ] Q4 Restaurant menu
 - [ ] Q5 Travel guide
 - [ ] Q6 Photography portfolio
