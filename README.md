@@ -30,7 +30,7 @@ you're in VS Code or Codespaces.
 - [x] Q2 Terms & Conditions page
 - [x] Q3 Science notes
 - [x] Q4 Restaurant menu
-- [ ] Q5 Travel guide
+- [x] Q5 Travel guide
 - [ ] Q6 Photography portfolio
 - [ ] Q7 Product card
 - [ ] Q8 College weekly timetable
