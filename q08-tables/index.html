@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Time Table</title>
+    </head>
+    <body>
+        <main>
+            <!--
+              TABLE ALIGNMENT NOTES:
+              - Total Columns: 3 (Student Name, Subject, Marks).
+              - Row 1 of each student: Contains 3 cells. The Student Name <th rowspan="2" scope="row">
+                occupies Column 1 across both rows, followed by 3 <td> cells in Columns 2–3.
+              - Row 2 of each student: Contains only 3 <td> cells (Subject, Marks).
+                The Name cell is intentionally omitted here because Column 1 is already spanned
+                from the row above—keeping all 3 columns aligned without spilling over.
+            -->
+
+            <!--Weekly class timetable-->
+            <section>
+                <h1>Time Table</h1>
+                <table border="1">
+                    <caption>
+                        <!--caption of table-->
+                        Weekly Class Timetable
+                    </caption>
+                    <thead>
+                        <!--Heading of the table-->
+                        <tr>
+                            <th scope="col">Time</th>
+                            <th scope="col">Monday</th>
+                            <th scope="col">Tuesday</th>
+                            <th scope="col">Wednesday</th>
+                            <th scope="col">Thursday</th>
+                            <th scope="col">Friday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!--body of table-->
+                        <tr>
+                            <th scope="row">9.00 &ndash; 10.00</th>
+                            <td>Math</td>
+                            <td>English</td>
+                            <td>Science</td>
+                            <td>Hindi</td>
+                            <td>Social</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">10.00 &ndash; 11.00</th>
+                            <td>English</td>
+                            <!--lab section-->
+                            <td rowspan="2">Science Lab</td>
+                            <td>Math</td>
+                            <td>Hindi</td>
+                            <td>English</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">11.00 &ndash; 12.00</th>
+                            <td>Social</td>
+                            <td>Hindi</td>
+                            <td>Computer</td>
+                            <td>Math</td>
+                        </tr>
+                        <tr>
+                            <!--lunch section -->
+                            <th scope="row">12.00 &ndash; 01.00</th>
+                            <td colspan="5">LUNCH BREAK</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">01.00 &ndash; 02.00</th>
+                            <td>Hindi</td>
+                            <td>Math</td>
+                            <td>English</td>
+                            <td>Social</td>
+                            <td>Science</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">02.00 &ndash; 03.00</th>
+                            <td>Computer</td>
+                            <td>Social</td>
+                            <td>Art</td>
+                            <td>English</td>
+                            <td>P.E.</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <!--footer of table-->
+                        <tr>
+                            <td colspan="6">
+                                Note: Science Lab is a 2-hour session
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--Result table-->
+            <section>
+                <h2>Result</h2>
+                <table border="1">
+                    <caption>
+                        Term I Exam Results
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Student</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">Marks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Aarav Sharma</td>
+                            <td>Theory</td>
+                            <td>78</td>
+                        </tr>
+                        <tr>
+                            <td>Practical</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Diya Patel</td>
+                            <td>Theory</td>
+                            <td>82</td>
+                        </tr>
+                        <tr>
+                            <td>Practical</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Rohan Verma</td>
+                            <td>Theory</td>
+                            <td>74</td>
+                        </tr>
+                        <tr>
+                            <td>Practical</td>
+                            <td>18</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Total Students: 3</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </main>
+    </body>
+</html>
