@@ -26,7 +26,7 @@ Open the `.html` file in your browser, or use the Live Server extension if you'r
 - [x] Q6 Photography portfolio
 - [x] Q7 Product card
 - [x] Q8 College weekly timetable
-- [ ] Q9 Job application form
+- [x] Q9 Job application form
 - [ ] Q10 Daily News
 - [ ] Q11 Online course landing page
 - [ ] Q12 Resume
