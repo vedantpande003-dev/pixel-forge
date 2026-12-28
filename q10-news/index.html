@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PitchSide Daily</title>
+</head>
+
+<body>
+    <header>
+        <!-- 1. Site <header> vs. Article <header>:
+     - Site <header> holds the site logo ("PitchSide Daily") and <nav>.
+      -->
+        <p>
+            Thu, December 3<sup>rd</sup> 2026
+        </p>
+
+        <div>
+            <div class="logo">
+                <h1>
+                    <a href="#">PitchSide Daily</a>
+                </h1>
+            </div>
+            <p> Your daily source for live match reports,
+                transfer updates, and global football coverage.
+            </p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#top-stories">Top Stories</a></li>
+                <li><a href="#latest-news">Latest News</a></li>
+                <li><a href="#most-viewed">Most Viewed</a></li>
+                <li><a href="#leagues">Leagues</a></li>
+                <li><a href="#transfers">Transfers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. "Related Posts" (our <section> and <section>):
+     - Separate from <article>. <article> holds only the 3-paragraph match report so it stays self-contained;
+       other stories sit outside </article> in their own <section> tags. -->
+        <!-- article section -->
+         <!-- - Article holds only that match's <h1> title and <time datetime="2026-12-03">. -->
+        <article>
+            <h2>Stoppage-Time Header Seals Unforgettable 3&dash;2 Thriller</h2>
+            <p>
+                By Rohan Verma, SPORTS DESK
+                <time datetime="2026-12-03">
+                    December 3, 2026
+                </time>
+            </p>
+            <figure>
+                <img src="./img1.png" alt="Stoppage-Time Header Seals Unforgettable 3&dash;2 Thriller" height="900"
+                    width="1500">
+                <figcaption>
+                    Stoppage-Time Header Seals Unforgettable 3&dash;2 Thriller
+                </figcaption>
+            </figure>
+            <p>
+                Under cold stadium floodlights and a relentless winter drizzle, United and Rovers delivered a match that
+                kept forty thousand supporters on their feet from the opening whistle. Rovers stunned the home crowd
+                inside twelve minutes when Marcus Vance curled a low free kick past the outstretched fingertips of the
+                keeper, only for United's teenage winger Leo Silva to answer back before halftime with a blistering
+                solo
+                run and near-post finish. Both sides traded crisp passing and heavy tackles across a breathless first
+                half, heading into the tunnel locked at one apiece with neither manager willing to settle for caution.
+            </p>
+
+            <p>
+                The second half erupted into end-to-end chaos as fatigue stretched both midfields thin. Rovers reclaimed
+                the lead in the 68th minute after a sweeping counterattack ended with a calm tap-in at the back post,
+                forcing United to throw defenders forward in search of an equalizer. Their gamble paid off ten minutes
+                from time when captain David Brooks thundered a twenty-five-yard volley off the underside of the
+                crossbar and over the line, igniting a deafening roar that shook the stands.
+            </p>
+
+            <p>
+                With four minutes of stoppage time announced and a draw looking inevitable, United won one final corner
+                kick in the dying seconds. Brooks whipped an in-swinging delivery into a crowded six-yard box, where
+                center-back Kofi Mensah rose highest above his marker to power a header into the top corner. The final
+                whistle blew moments after the restart, sealing a dramatic 3&dash;2 victory that players and fans alike
+                will
+                remember long after the season ends.
+            </p>
+
+        </article>
+        <section class="top-stories">
+            <h2>Top Stories</h2>
+            <!-- Block 1: Year-End League Headlines -->
+            <div class="league-headlines">
+                <h3>Year-End League Headlines</h3>
+
+                <div class="story-card">
+                    <h4>Barcelona Dominate La Liga Heading Into 2027</h4>
+                    <figure>
+                        <img src="./img4.png" alt="Barcelona Dominate La Liga Heading Into 2027" height="100"
+                            width="100">
+                        <figcaption>
+                            Barcelona Dominate La Liga Heading Into 2027
+                        </figcaption>
+                    </figure>
+                    <p>
+                        <time datetime="2026-12-28">December 28, 2026</time>
+                    </p>
+                    <p>
+                        Barcelona sit eight points clear of Real Madrid at the winter break after winning 17 of their
+                        opening 18 matches. Raphinha has led the charge with 24 league goals as the Catalan club scored
+                        71 times before the turn of the year.
+                    </p>
+                </div>
+
+                <div class="story-card">
+                    <h4>Lazio Surprise Italy at the Top of Serie A</h4>
+                    <figure>
+                        <img src="./img5.png" alt="Lazio Surprise Italy at the Top of Serie A" height="100" width="100">
+                        <figcaption>
+                            Lazio Surprise Italy at the Top of Serie A
+                        </figcaption>
+                    </figure>
+                    <p>
+                        <time datetime="2026-12-28">December 28, 2026</time>
+                    </p>
+                    <p>
+                        Under manager Gennaro Gattuso, Lazio hold a five-point cushion at the summit with 13 wins from
+                        16 matches. They are chasing their first Scudetto since 1999–2000 ahead of Inter Milan, AC
+                        Milan, and Roma.
+                    </p>
+                </div>
+
+                <div class="story-card">
+                    <h4>Tightest Title Race Unfolds in the Bundesliga</h4>
+                    <figure>
+                        <img src="./img7.png" alt="Tightest Title Race Unfolds in the Bundesliga" height="100"
+                            width="100">
+                        <figcaption>
+                            Tightest Title Race Unfolds in the Bundesliga
+                        </figcaption>
+                    </figure>
+                    <p>
+                        <time datetime="2026-12-28">December 28, 2026</time>
+                    </p>
+                    <p>
+                        Just two points separate leaders Bayer Leverkusen from fourth-place Bayern Munich entering the
+                        winter break. Leverkusen climbed to first on a six-game winning streak, while Freiburg sit
+                        second ahead of Borussia Dortmund.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Block 2: Injury & Transfer News -->
+            <div class="injury-news">
+                <h3>Injuries &amp; Winter Window</h3>
+
+                <div class="story-card">
+                    <h4>Lamine Yamal Nears Return for Catalan Derby</h4>
+                    <figure>
+                        <img src="./img8.png" alt="Lamine Yamal" height="100" width="100">
+                        <figcaption>
+                            Lamine Yamal Nears Return for Catalan Derby
+                        </figcaption>
+                    </figure>
+                    <p>
+                        <time datetime="2026-12-28">December 28, 2026</time>
+                    </p>
+                    <p>
+                        After missing recent action through injury, Lamine Yamal is expected back for Barcelona's
+                        opening match of 2027 against Espanyol. He wraps up 2026 with 30 goals, 22 assists, and three
+                        major trophies.
+                    </p>
+                </div>
+
+                <div class="story-card">
+                    <h4>Serie A Opens the Winter Transfer Window Early</h4>
+                    <figure>
+                        <img src="./img9.png" alt="Serie A Opens the Winter Transfer Window Early" height="100"
+                            width="100">
+                        <figcaption>
+                            Serie A Opens the Winter Transfer Window Early
+                        </figcaption>
+                    </figure>
+                    <p>
+                        <time datetime="2026-12-28">December 28, 2026</time>
+                    </p>
+                    <p>
+                        Italy's winter transfer market officially opened on December 28, giving Serie A clubs a head
+                        start before the Premier League, Bundesliga, and Ligue 1 open on January 1.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="latest-news">
+            <h2>Latest News</h2>
+
+            <div class="news-grid">
+                <div class="news-card">
+                    <img src="arsenal-palace.jpg" alt="Crystal Palace and Arsenal players in action" />
+                    <h3>Crystal Palace Hold Leaders Arsenal to 1–1 Draw</h3>
+                </div>
+
+                <div class="news-card">
+                    <img src="globe-soccer-awards.jpg" alt="Lamine Yamal, Kylian Mbappé, and Cristiano Ronaldo"
+                        height="100" width="100" />
+                    <h3>Ronaldo, Yamal, and Mbappé Headline Tonight's Globe Soccer Awards</h3>
+                </div>
+
+                <div class="news-card">
+                    <img src="de-bruyne-napoli.jpg" alt="Kevin De Bruyne in training" height="100" width="100" />
+                    <h3>PSV Close In on Kevin De Bruyne Deal as Italy Window Opens</h3>
+                </div>
+
+                <div class="news-card">
+                    <img src="jack-grealish-everton.jpg" alt="Jack Grealish on the pitch for Everton" height="100"
+                        width="100" />
+                    <h3>Everton Forced to Face Manchester City Without On-Loan Grealish</h3>
+                </div>
+            </div>
+        </section>
+        <aside class="most-viewed">
+            <h2>Most Viewed</h2>
+
+            <ol class="most-viewed-list">
+                <li>
+                    <a href="#story-1">Stoppage-Time Header Seals Unforgettable 3–2 Thriller</a>
+                </li>
+                <li>
+                    <a href="#story-2">Barcelona Dominate La Liga With 8-Point Lead Into 2027</a>
+                </li>
+                <li>
+                    <a href="#story-3">Crystal Palace Hold Premier League Leaders Arsenal to 1–1 Draw</a>
+                </li>
+                <li>
+                    <a href="#story-4">Ronaldo, Yamal, and Mbappé Headline Tonight's Globe Soccer Awards</a>
+                </li>
+                <li>
+                    <a href="#story-5">PSV Close In on Kevin De Bruyne Deal as Winter Window Opens</a>
+                </li>
+            </ol>
+            <!-- Sidebar Advertisement Block -->
+            <div class="sidebar-ad" aria-label="Advertisement">
+                <span class="ad-label">Advertisement</span>
+                <a href="#" class="ad-banner" target="_blank" rel="sponsored noopener">
+                    <img src="ad-banner.jpg" alt="New Season Football Kits – Shop Now" height="100" width="100" />
+                    <div class="ad-copy">
+                        <strong>2026/27 Winter Kit Drop</strong>
+                        <p>Get 20% off official club jerseys before the New Year kickoff.</p>
+                        <span class="ad-cta">Shop Now</span>
+                    </div>
+                </a>
+            </div>
+        </aside>
+        <section class="newsletter">
+            <!-- 3. "Subscribe" form (<section>):
+             - Belongs to the site, not the single match <article>, so it sits outside </article> right above <footer>. -->
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get daily match reports, transfer alerts, and breaking football news delivered straight to your inbox.
+            </p>
+
+            <form class="newsletter-form" action="#" method="post">
+                <label for="subscriber-email" class="visually-hidden">Email address</label>
+                <input type="email" id="subscriber-email" name="email" placeholder="Enter your email address"
+                    required />
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <!-- 4. Copyright text (<div>):
+        - Belongs to the site, placed at the very bottom inside <footer>. -->
+        <div>
+            <div>
+                <h3>PitchSide Daily</h3>
+                <p>Your daily source for live match reports,
+                    transfer updates, and global football coverage.
+                </p>
+            </div>
+
+            <div>
+                <h4>Leagues</h4>
+                <ul>
+                    <li><a href="https://www.premierleague.com/en">Premier League</a></li>
+                    <li><a href="https://www.laliga.com/en">La Liga</a></li>
+                    <li><a href="https://www.serie-a.com/en">Serie A</a></li>
+                    <li><a href="https://www.bundesliga.com/en">Bundesliga</a></li>
+                    <li><a href="https://www.ligue1.com/en">Ligue 1</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#top-stories">Top Stories</a></li>
+                    <li><a href="#latest-news">Latest News</a></li>
+                    <li><a href="#most-viewed">Most Viewed</a></li>
+                    <li><a href="#newsletter">Newsletter</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="https://www.X.com/Pitchsidedaily">X (Twitter)</a></li>
+                    <li>
+                        <a href="https://www.Instagram.com/Pitchsidedaily">Instagram</a>
+                    </li>
+                    <li>
+                        <a href="https://www.YouTube.com/Pitchsidedaily">YouTube
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div>
+            <p> &copy;
+                <time datetime="2026">2026</time>
+                PitchSide Daily. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
